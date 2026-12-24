@@ -2,7 +2,7 @@
 
 **Halime Doğan – 2026**
 
-Bu depo, aynı başlıklı kitap bölümündeki Pima Indians Diabetes uygulamasının tekrarlanabilir Python analizini içerir. Çalışma, mevcut diyabet durumunun sınıflandırılmasıyla sınırlıdır; belirli bir gelecek zaman aralığındaki diyabet insidansını tahmin etmez.
+Bu depo, aynı başlıklı kitap bölümündeki Pima Indians Diabetes uygulamasının tekrarlanabilir Python analizini içerir. Çalışma, veri setinde kayıtlı ikili sonuç değişkeninin sınıflandırılmasına dayanmaktadır. Özgün araştırmada beş yıllık süre içerisinde diyabet gelişiminin tahmin edilmesi amaçlanmış olmakla birlikte, kullanılan CSV dosyasında bireysel takip süreleri ve tanı tarihleri bulunmadığından zamana bağlı risk tahminleri ayrıca değerlendirilmemiştir. Model eğitim ve araştırma amaçlıdır; klinik tanı aracı olarak kullanılmamalıdır.
 
 ## Dosyalar
 
